@@ -1,0 +1,363 @@
+[
+    {
+        "id":  "18",
+        "number":  "18",
+        "lead":  "Dear students,\nThe annual Riverdale Science Fair will be held on July 18 with the theme “Sustainable Future.”",
+        "sections":  {
+                         "A":  "You are invited to present a project, experiment, or model related to environmental conservation or renewable energy.",
+                         "B":  "Although we announced the fair last month, student registration is still lower than we expected.\nTherefore, we would like to encourage more of you to take part.",
+                         "C":  "You will have the opportunity to showcase your work for teachers, peers, and local scientists.\nIf you are interested, please submit a brief description of your work by June 25.\nWe look forward to your participation.\nMr. Howard, Science Teacher."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  2,
+        "explanation":  "이 글은 과학 박람회 개최 사실을 알리고 학생들의 참가 신청을 독려하는 안내문이다.\n\n① (B)가 먼저 온다. 주어진 글에서 박람회의 일시와 주제가 제시되었으므로, 이어서 지난달 공지했지만 등록자가 적다는 문제 상황과 그래서 더 많은 참가를 권한다는 목적이 자연스럽다.\n② 다음은 (A)이다. 참가를 독려한 뒤에는 학생들이 무엇을 발표할 수 있는지, 즉 환경 보전이나 재생 가능 에너지 관련 프로젝트를 제시한다.\n③ 마지막은 (C)이다. 발표 기회와 제출 기한을 안내하고, 참여를 기대한다는 인사와 발신자 정보로 편지가 마무리된다.\n\n따라서 흐름은\n주어진 글 → (B) → (A) → (C)이다.\n\n정답: ② (B) - (A) - (C)\n\n💡 핵심 단서\n\n* Although we announced the fair last month로 앞선 공지 뒤의 문제 상황이 제시됨\n* Therefore가 참가 독려 목적을 직접 연결함\n* If you are interested와 We look forward to your participation이 안내문의 마무리 역할을 함\n\n📌 흐름\n\n주어진 글\n→ (B)\n→ (A)\n→ (C)\n\n📝 한 줄 요약\n\n과학 박람회 참가 독려"
+    },
+    {
+        "id":  "19",
+        "number":  "19",
+        "lead":  "Luna went to the bakery to pick up a chocolate cake for her dad’s 70th birthday.\nAs she opened the box, she couldn’t understand what she saw.",
+        "sections":  {
+                         "A":  "Knowing she had chosen a quality bakery, Luna said, “I see. Well, this looks perfect, even better than I imagined.”",
+                         "B":  "It was a lemon cake.\nThen she noticed the message on top.\nIt said, “Happy 50th Birthday, Dad!”\nLuna said to the baker, “I don’t get it.\nThe flavor and the message are wrong.”\nShe wondered if she made a mistake when ordering.",
+                         "C":  "The baker asked her to wait and walked away.\nMoments later, he returned with her cake, explaining they had received two similar orders."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  3,
+        "explanation":  "이 글은 Luna가 잘못된 케이크를 받았다고 당황했다가, 빵집의 설명을 듣고 안심하는 상황에 관한 글이다.\n\n① (B)가 먼저 온다. 주어진 글에서 Luna가 상자를 열고 본 것을 이해하지 못했다고 했으므로, 이어서 레몬 케이크와 잘못된 생일 메시지를 확인하는 장면이 와야 한다.\n② 다음은 (C)이다. Luna가 맛과 메시지가 틀렸다고 말한 뒤, 제빵사가 기다려 달라고 하고 실제 케이크를 가져오며 주문이 바뀐 이유를 설명한다.\n③ 마지막은 (A)이다. 문제가 해결된 후에야 Luna가 훌륭한 빵집을 선택했다고 생각하며 만족스럽게 말할 수 있다.\n\n따라서 흐름은\n주어진 글 → (B) → (C) → (A)이다.\n\n정답: ③ (B) - (C) - (A)\n\n💡 핵심 단서\n\n* It was a lemon cake가 주어진 글의 이상한 장면을 구체화함\n* The baker asked her to wait가 Luna의 항의 뒤에 이어지는 반응임\n* Knowing she had chosen a quality bakery는 문제가 해결된 뒤의 평가임\n\n📌 흐름\n\n주어진 글\n→ (B)\n→ (C)\n→ (A)\n\n📝 한 줄 요약\n\n케이크 착오와 해결"
+    },
+    {
+        "id":  "20",
+        "number":  "20",
+        "lead":  "We can sometimes assume that the whole will be as good as each of its parts.\nSuppose, for example, you’re in charge of a startup, and you know that everyone you’ve brought on board is productive and efficient.",
+        "sections":  {
+                         "A":  "The fallacy of composition fails to allow for how the different “parts” interact with each other — if, for example, your efficient administrator and your highly skilled head of IT each assumes the other is in charge of collating prototype test results, then you have a problem.",
+                         "B":  "Equally, a unit composed of good people can still be working on a doomed project, and a project composed of good ideas may lack a stable center.\nWhen assembling a team with a common goal, always check the overall view as well as the individuals involved.",
+                         "C":  "It might seem logical to assume that, as a result, the startup will be productive and efficient, too — but this isn’t necessarily true."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  4,
+        "explanation":  "이 글은 좋은 구성원들이 모였다고 해서 전체 조직이나 프로젝트가 반드시 잘 작동하는 것은 아니라는 내용이다.\n\n① (C)가 먼저 온다. 주어진 글에서 생산적이고 효율적인 사람들로 스타트업을 꾸린 상황을 제시했으므로, 그 결과 스타트업도 효율적일 것 같지만 반드시 그렇지 않다는 전환이 이어진다.\n② 다음은 (A)이다. 왜 그렇지 않은지 구성의 오류를 설명하며, 서로의 역할을 잘못 가정하는 예시로 부분들의 상호작용 문제가 드러난다.\n③ 마지막은 (B)이다. 좋은 사람이나 좋은 아이디어만으로도 실패할 수 있다는 추가 설명 뒤, 팀을 구성할 때 개인뿐 아니라 전체 관점을 보라는 결론으로 마무리된다.\n\n따라서 흐름은\n주어진 글 → (C) → (A) → (B)이다.\n\n정답: ④ (C) - (A) - (B)\n\n💡 핵심 단서\n\n* as a result가 주어진 스타트업 예시를 직접 받음\n* but this isn’t necessarily true가 반박의 출발점임\n* Equally와 always check가 추가 예시와 결론을 이끎\n\n📌 흐름\n\n주어진 글\n→ (C)\n→ (A)\n→ (B)\n\n📝 한 줄 요약\n\n부분보다 전체를 보라"
+    },
+    {
+        "id":  "21",
+        "number":  "21",
+        "lead":  "Humans excel at visual imagery.\nOur brains evolved this ability to create an internal mental picture or model of the world in which we can rehearse forthcoming actions, without the risks or the penalties of doing them in the real world.",
+        "sections":  {
+                         "A":  "If your internal model of the world were a perfect substitute, then anytime you felt hungry you could simply imagine yourself at a banquet, consuming a feast.\nYou would have no incentive to find real food and would soon starve to death.\nAs the Bard said, “You cannot cloy the hungry edge of appetite by bare imagination of a feast.”",
+                         "B":  "But evolution has seen to it that such internally generated representations are never as authentic as the real thing.\nThis is a wise bit of self­restraint on your genes’ part.",
+                         "C":  "There are even hints from brain­imaging studies by Harvard University psychologist Steve Kosslyn showing that your brain uses the same regions to imagine a scene as when you actually view one."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  5,
+        "explanation":  "이 글은 인간의 시각적 상상 능력이 실제 경험과 비슷한 뇌 영역을 쓰지만, 생존을 위해 실제와 완전히 같지는 않게 제한되어 있다는 내용이다.\n\n① (C)가 먼저 온다. 주어진 글에서 뇌가 내적 정신 그림을 만든다고 했으므로, 상상과 실제 보기에서 같은 뇌 영역이 사용된다는 연구 단서가 이어진다.\n② 다음은 (B)이다. 그러나 But을 통해 그런 내적 표상이 실제만큼 진짜는 아니도록 진화가 제한했다는 핵심 전환이 나온다.\n③ 마지막은 (A)이다. 만약 내적 모델이 완벽한 대체물이라면 배고픔을 상상만으로 해결하려 해 실제 음식을 찾지 않아 굶게 된다는 예시가 그 제한의 이유를 설명한다.\n\n따라서 흐름은\n주어진 글 → (C) → (B) → (A)이다.\n\n정답: ⑤ (C) - (B) - (A)\n\n💡 핵심 단서\n\n* There are even hints가 앞의 뇌 기능 설명을 연구 증거로 확장함\n* But evolution has seen to it이 실제와 상상의 차이를 만드는 전환점임\n* If your internal model were a perfect substitute가 제한이 필요한 이유를 가정으로 설명함\n\n📌 흐름\n\n주어진 글\n→ (C)\n→ (B)\n→ (A)\n\n📝 한 줄 요약\n\n상상은 실제를 대신 못함"
+    },
+    {
+        "id":  "22",
+        "number":  "22",
+        "lead":  "For each objective probability — from one percent to 100 percent — we want to know the subjective probability weight.\nWhen we make decisions, do we treat a one­percent chance just like one percent, or like something else?",
+        "sections":  {
+                         "A":  "That is, an event that has an objective one­percent chance of occurring could subjectively seem like it has a five­percent chance of occurring.\nWe overestimate the likelihood of these low­probability events.",
+                         "B":  "Events that could happen but aren’t likely — low­probability events — can be defined as probabilities up to about 25 percent.\nLow­probability events tend to factor more into decisions than they should.",
+                         "C":  "In general, the smaller the probability, the more we overestimate its likelihood.\nFor example, people who play the lottery are often optimistic about winning.\nHowever, the odds of a single ticket winning the largest, most popular U.S. lotteries are on the order of one in 175 million."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  2,
+        "explanation":  "이 글은 사람들이 낮은 확률 사건을 실제보다 더 크게 느끼고 의사결정에 과도하게 반영한다는 내용이다.\n\n① (B)가 먼저 온다. 주어진 글에서 객관적 확률과 주관적 확률 가중치를 묻고 있으므로, 낮은 확률 사건의 범위와 그것이 의사결정에 과도하게 반영된다는 설명이 이어진다.\n② 다음은 (A)이다. That is가 앞의 내용을 구체화하며, 객관적 1퍼센트가 주관적으로 5퍼센트처럼 느껴질 수 있다는 예를 제시한다.\n③ 마지막은 (C)이다. 일반화된 원리를 제시한 뒤 복권 사례를 통해 매우 낮은 확률을 낙관적으로 보는 현상을 마무리한다.\n\n따라서 흐름은\n주어진 글 → (B) → (A) → (C)이다.\n\n정답: ② (B) - (A) - (C)\n\n💡 핵심 단서\n\n* low­probability events가 주어진 질문의 한 사례로 정의됨\n* That is가 낮은 확률 과대평가를 구체적으로 설명함\n* For example과 However가 복권 사례와 실제 확률을 연결함\n\n📌 흐름\n\n주어진 글\n→ (B)\n→ (A)\n→ (C)\n\n📝 한 줄 요약\n\n낮은 확률을 과대평가"
+    },
+    {
+        "id":  "23",
+        "number":  "23",
+        "lead":  "Many of the barriers to trade exist not because of a lack of markets or customers, but because there are major barriers to getting products to market at competitive prices.\nTransaction costs are significant for companies — not only the straight exchange costs, but also the cost of converting, paying, and hedging funds just to pay for the goods and services.",
+        "sections":  {
+                         "A":  "So a common currency provides for a strong economic foundation that all can benefit from.",
+                         "B":  "Having a common currency means that many of those transaction costs disappear and the savings can be reinvested back into firms’ productivity and innovation.\nBasically, useless costs turn into productive costs — with longer­term benefits to the whole economy.",
+                         "C":  "By unifying some of the currencies, whole economies benefit and grow more than they would as independents."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  3,
+        "explanation":  "이 글은 공동 통화가 거래 비용을 줄이고 그 절감분을 생산성과 혁신에 돌려 경제 전체에 이익을 준다는 내용이다.\n\n① (B)가 먼저 온다. 주어진 글에서 기업의 거래 비용이 크다고 했으므로, 공동 통화가 그 비용을 없애고 절감분을 재투자하게 한다는 설명이 이어진다.\n② 다음은 (C)이다. 비용 절감이 생산적 비용으로 바뀐다는 설명 뒤, 일부 통화를 통합하면 경제 전체가 독립적으로 있을 때보다 더 성장한다는 결과가 나온다.\n③ 마지막은 (A)이다. So를 통해 앞선 내용을 종합하여 공동 통화가 모두에게 이익이 되는 경제적 토대를 제공한다고 결론짓는다.\n\n따라서 흐름은\n주어진 글 → (B) → (C) → (A)이다.\n\n정답: ③ (B) - (C) - (A)\n\n💡 핵심 단서\n\n* those transaction costs가 주어진 글의 Transaction costs를 가리킴\n* Basically가 비용 절감의 의미를 재진술함\n* So가 공동 통화의 최종 이점을 결론으로 제시함\n\n📌 흐름\n\n주어진 글\n→ (B)\n→ (C)\n→ (A)\n\n📝 한 줄 요약\n\n공동 통화의 경제 이점"
+    },
+    {
+        "id":  "24",
+        "number":  "24",
+        "lead":  "The light from even our nearest stellar neighbour takes four years to reach us.\nWhen we look at the stars, we are looking back in time.",
+        "sections":  {
+                         "A":  "The further we can collect light from, the further back in time we can look.\nIf you look at the bright star Betelgeuse, which glows in the Orion constellation, you wind time back more than six hundred years.\nIts reddish glow started its journey to Earth in the Middle Ages.",
+                         "B":  "The stars in Orion’s belt are even further away.\nTheir light, familiar to generations of humans, has travelled at least 1,000 years to reach us.\nThis means we have a chance of understanding the history of the universe because we can see the more distant parts of it as they were in the past, thousands or millions or billions of years ago.",
+                         "C":  "This is an incredible gift.\nWe can see parts of space, parts of our universe, as they were many years ago."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  4,
+        "explanation":  "이 글은 별빛이 지구에 도달하는 데 시간이 걸리기 때문에, 별을 보는 일이 우주의 과거를 보는 것과 같다는 내용이다.\n\n① (C)가 먼저 온다. 주어진 글에서 별을 볼 때 과거를 본다고 했으므로, This is an incredible gift가 그 사실을 평가하고 우주의 과거 모습을 볼 수 있다고 설명한다.\n② 다음은 (A)이다. 더 먼 빛일수록 더 먼 과거를 본다는 원리를 제시하고, Betelgeuse의 빛이 중세에 출발했다는 사례로 확장한다.\n③ 마지막은 (B)이다. Orion 벨트의 별들이 더 멀다는 추가 사례를 제시한 뒤, 이를 통해 우주의 역사를 이해할 기회를 얻는다는 결론으로 끝난다.\n\n따라서 흐름은\n주어진 글 → (C) → (A) → (B)이다.\n\n정답: ④ (C) - (A) - (B)\n\n💡 핵심 단서\n\n* This is가 주어진 글의 “과거를 본다”는 사실을 받음\n* The further..., the further...가 원리를 제시함\n* This means가 별빛 사례들을 우주 역사 이해로 종합함\n\n📌 흐름\n\n주어진 글\n→ (C)\n→ (A)\n→ (B)\n\n📝 한 줄 요약\n\n별빛은 과거의 창"
+    },
+    {
+        "id":  "26",
+        "number":  "26",
+        "lead":  "Jacob Lawrence was an American painter known for vivid scenes of African­American history and daily life.\nBorn in Atlantic City in 1917, he moved to Harlem at 13 and studied art at Utopia Children’s Center.",
+        "sections":  {
+                         "A":  "During World War II, he served in the U.S. Coast Guard and produced many paintings, but most of them were lost.\nLater, he taught at the University of Washington for 16 years.\nThroughout his lifetime, he received honorary degrees from several universities, including Harvard.\nUntil a few weeks before his death, he continued to explore the lives of African­Americans through his painting.",
+                         "B":  "The Migration Series, widely regarded as Jacob Lawrence’s masterpiece, brought him national recognition.",
+                         "C":  "He used bright colors and simplified shapes in his paintings."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  5,
+        "explanation":  "이 글은 Jacob Lawrence의 생애와 화풍, 대표작, 이후 활동을 시간 흐름에 따라 소개하는 글이다.\n\n① (C)가 먼저 온다. 주어진 글에서 화가로서의 정체성과 성장 배경이 제시되었으므로, 그의 그림에 사용된 밝은 색채와 단순화된 형태라는 화풍 설명이 자연스럽다.\n② 다음은 (B)이다. 화풍을 소개한 뒤 그의 걸작 The Migration Series가 전국적 인정을 가져왔다는 대표작 설명이 이어진다.\n③ 마지막은 (A)이다. 이후 제2차 세계대전 복무, 대학 강의, 명예 학위, 사망 전까지 이어진 작품 활동이 생애 후반의 흐름으로 정리된다.\n\n따라서 흐름은\n주어진 글 → (C) → (B) → (A)이다.\n\n정답: ⑤ (C) - (B) - (A)\n\n💡 핵심 단서\n\n* He used bright colors가 화가 소개 뒤의 화풍 설명임\n* The Migration Series가 화풍 설명 뒤 대표작으로 제시됨\n* During World War II와 Later가 시간 순서를 분명히 함\n\n📌 흐름\n\n주어진 글\n→ (C)\n→ (B)\n→ (A)\n\n📝 한 줄 요약\n\nLawrence의 화가 생애"
+    },
+    {
+        "id":  "29",
+        "number":  "29",
+        "lead":  "The renowned British philosopher Alfred North Whitehead asserted that “civilization advances by extending the number of operations we can perform without thinking about them.”",
+        "sections":  {
+                         "A":  "Mailed­out coupons that ― because of a printing error ― offered no savings to recipients ② producing(→produced) just as much customer response as did error­free coupons that offered substantial savings.\nThe obvious but instructive point here is ③ that we expect discount coupons to do double duty.",
+                         "B":  "Take, for example, the “advance” ① offered to civilization by the discount coupon, which allows consumers to assume that they will receive a reduced purchase price by presenting the coupon.\nThe extent to which we have learned to operate mechanically on that assumption is illustrated in the experience of one automobile­tire company.",
+                         "C":  "Not only ④ do we expect them to save us money, we also expect them to save us the time and mental energy required to think about how to do it.\nIn today’s world, we need the first advantage to handle pocketbook strain; but we need the second advantage to handle something ⑤ potentially more important ― brain strain."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  2,
+        "explanation":  "이 글은 할인 쿠폰이 돈 절약뿐 아니라 생각할 필요를 줄여 주는 자동화된 행동의 사례라는 내용이다.\n\n① (B)가 먼저 온다. 주어진 글에서 생각하지 않고 수행하는 작업이 문명을 진보시킨다고 했으므로, 할인 쿠폰이라는 구체적 사례를 Take, for example로 제시한다.\n② 다음은 (A)이다. 자동차 타이어 회사의 경험이 언급된 뒤, 실제로 절약이 없는 쿠폰도 반응을 얻었다는 사례가 나오며 쿠폰의 이중 역할이 드러난다.\n③ 마지막은 (C)이다. Not only가 앞의 double duty를 받아 돈과 정신적 에너지를 모두 절약한다는 내용을 풀어 주고, pocketbook strain과 brain strain의 대비로 마무리한다.\n\n따라서 흐름은\n주어진 글 → (B) → (A) → (C)이다.\n\n정답: ② (B) - (A) - (C)\n\n💡 핵심 단서\n\n* Take, for example가 일반 명제를 할인 쿠폰 사례로 연결함\n* one automobile­tire company 뒤에 해당 회사의 쿠폰 사례가 이어짐\n* double duty와 Not only가 쿠폰의 두 가지 기능을 연결함\n\n📌 흐름\n\n주어진 글\n→ (B)\n→ (A)\n→ (C)\n\n📝 한 줄 요약\n\n쿠폰은 생각도 줄인다"
+    },
+    {
+        "id":  "30",
+        "number":  "30",
+        "lead":  "Usually, innovative high­tech products have low price elasticity.\nThis means that high variation in price, an increase as well as a decrease, does not significantly modify ① demand.",
+        "sections":  {
+                         "A":  "At that stage, the competitors are not interested in ④ lowering their price significantly whatsoever, because they are chasing the same categories of customers, not sensitive to price.\nFurthermore, the high price of these products is often perceived as a sign of quality and ⑤ reinforces a customer’s confidence in the company.",
+                         "B":  "These high­tech products have few substitutes, meaning that the costs to switch to another product are ② high.\nAdditionally, at the first stage of the technology, buyers — either innovators or forerunners — are ③ more(→less) sensitive to price than to additional performance; they often have deep pockets or are ready to spend a lot for a new innovative and outstanding product.",
+                         "C":  "For instance, with its new product range, a high­end mobile phone manufacturer is aiming at the 3% of millionaire households with assets of more than $2.5 million; those are customers who are ready to accept the price range the manufacturer has set."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  3,
+        "explanation":  "이 글은 혁신적인 첨단 제품이 대체재가 적고 초기 구매자가 가격에 덜 민감하기 때문에 높은 가격을 유지할 수 있다는 내용이다.\n\n① (B)가 먼저 온다. 주어진 글에서 첨단 제품의 가격 탄력성이 낮다고 했으므로, 대체재가 적고 초기 구매자가 가격보다 성능에 더 초점을 둔다는 이유가 이어진다.\n② 다음은 (C)이다. For instance가 앞의 자금력 있는 초기 구매자 설명을 고급 휴대전화 제조업체의 사례로 구체화한다.\n③ 마지막은 (A)이다. At that stage가 초기 기술 단계와 고가 고객층 사례를 받아, 경쟁사도 가격 인하에 관심이 없고 높은 가격이 품질 신호로 작용한다고 마무리한다.\n\n따라서 흐름은\n주어진 글 → (B) → (C) → (A)이다.\n\n정답: ③ (B) - (C) - (A)\n\n💡 핵심 단서\n\n* These high­tech products가 주어진 글의 products를 이어 받음\n* For instance가 초기 구매자 설명의 구체적 예시를 이끎\n* At that stage가 앞의 first stage of the technology와 연결됨\n\n📌 흐름\n\n주어진 글\n→ (B)\n→ (C)\n→ (A)\n\n📝 한 줄 요약\n\n첨단 제품 가격 탄력성"
+    },
+    {
+        "id":  "31",
+        "number":  "31",
+        "lead":  "One easily underappreciated feature of a city street or square is its “future­proof” nature.\nThe ancient medieval squares in places like Marrakesh and Siena are still places where stuff is sold every day, even if the stuff itself has changed over the last five hundred years.",
+        "sections":  {
+                         "A":  "The same infrastructure supports evolving uses.\nJane Jacobs, the great prophet of the city economy, made much of this fact in her books, including The Death and Life of Great American Cities and The Nature of Economies.",
+                         "B":  "As she pointed out, the great advantage of a city architecture is its ability to support change in uses, and Jacobs correctly predicted the persistence of the city itself, unlike those who predicted the rise of the Internet would mean the death of the city.",
+                         "C":  "The city square is a fairly future­proof technology, as is the shopping street, even in an age of online shopping.\nFor example, the same physical store that once sold buggy whips and typewriters might now repair damaged phones and sell bubble tea."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  4,
+        "explanation":  "이 글은 도시 거리와 광장이 시대가 변해도 다양한 용도를 계속 수용하는 미래 대응적 공간이라는 내용이다.\n\n① (C)가 먼저 온다. 주어진 글에서 중세 광장이 여전히 물건이 팔리는 곳이라고 했으므로, 도시 광장과 쇼핑 거리가 온라인 쇼핑 시대에도 미래를 견디는 기술이라는 일반화와 상점 용도 변화의 예가 이어진다.\n② 다음은 (A)이다. The same infrastructure가 바로 앞의 동일한 물리적 상점 사례를 받아, 같은 기반 시설이 변화하는 용도를 지원한다고 정리한다.\n③ 마지막은 (B)이다. Jane Jacobs가 이 사실을 중시했다는 언급 뒤, As she pointed out으로 그녀의 주장과 도시의 지속성 예측을 설명한다.\n\n따라서 흐름은\n주어진 글 → (C) → (A) → (B)이다.\n\n정답: ④ (C) - (A) - (B)\n\n💡 핵심 단서\n\n* The city square가 주어진 글의 squares를 이어 일반화함\n* The same infrastructure가 앞의 same physical store를 받음\n* As she pointed out이 Jane Jacobs 언급 뒤에 와야 함\n\n📌 흐름\n\n주어진 글\n→ (C)\n→ (A)\n→ (B)\n\n📝 한 줄 요약\n\n도시는 변화를 견딘다"
+    },
+    {
+        "id":  "32",
+        "number":  "32",
+        "lead":  "The genomics revolution made it possible to see just how impactful touch is to plants on a deeper level.",
+        "sections":  {
+                         "A":  "Clearly, the plant was reorganizing its priorities to deal with the disturbance, and rerouting energy away from the hard work of getting taller.\nTouched multiple times, arabidopsis cut its upward growth rate by as much as 30 percent.",
+                         "B":  "They stroked the arabidopsis with soft paintbrushes, and then analyzed the plants’ genetic responses.\nWithin thirty minutes of being touched, 10 percent of the plant’s genome was altered.",
+                         "C":  "Peering at the genes of Arabidopsis thaliana, a weedy plant in the mustard family and the lab rat of the plant biology world, researchers saw that touch quietly triggered such a dramatic response in their hormones and gene expression that it could substantially inhibit their growth."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  5,
+        "explanation":  "이 글은 접촉이 식물의 유전자 발현과 성장에 큰 영향을 미쳐, 애기장대의 성장률까지 낮출 수 있다는 내용이다.\n\n① (C)가 먼저 온다. 주어진 글에서 유전체학이 접촉의 영향을 깊이 보게 했다고 했으므로, 연구자들이 Arabidopsis thaliana의 유전자를 보며 접촉 반응을 확인했다는 설명이 이어진다.\n② 다음은 (B)이다. 연구자들이 무엇을 했는지 구체적인 실험 방법과, 접촉 후 30분 안에 게놈 10퍼센트가 변했다는 결과가 제시된다.\n③ 마지막은 (A)이다. Clearly가 실험 결과의 의미를 해석하며, 식물이 성장보다 교란 대처에 에너지를 돌리고 반복 접촉 시 성장률이 낮아진다는 결론으로 끝난다.\n\n따라서 흐름은\n주어진 글 → (C) → (B) → (A)이다.\n\n정답: ⑤ (C) - (B) - (A)\n\n💡 핵심 단서\n\n* Peering at the genes가 유전체학 혁명과 직접 연결됨\n* They stroked the arabidopsis에서 They는 앞의 researchers를 가리킴\n* Clearly가 앞 실험 결과의 해석을 이끎\n\n📌 흐름\n\n주어진 글\n→ (C)\n→ (B)\n→ (A)\n\n📝 한 줄 요약\n\n접촉은 식물 성장 억제"
+    },
+    {
+        "id":  "33",
+        "number":  "33",
+        "lead":  "Evolution will come to a standstill until something in the conditions changes: the onset of an ice age, a change in the average rainfall of the area, a shift in the prevailing wind.",
+        "sections":  {
+                         "A":  "If there is a steady downward drift in the average temperature in the area, a drift that persists over centuries, successive generations of animals will be propelled by a steady selection ‘pressure’ in the direction, say, of growing longer coats of hair.",
+                         "B":  "Such changes do happen when we are dealing with a timescale as long as the evolutionary one.\nAs a consequence, evolution normally does not come to a halt, but constantly tracks the changing environment.",
+                         "C":  "If after a few thousand years of reduced temperature the trend reverses and average temperatures creep up again, the animals will come under the influence of a new selection pressure, and will be pushed towards growing shorter coats again."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  2,
+        "explanation":  "이 글은 환경 조건이 긴 시간 동안 변하기 때문에 진화가 멈추지 않고 변화하는 환경을 따라간다는 내용이다.\n\n① (B)가 먼저 온다. 주어진 글에서 조건이 바뀔 때까지 진화가 정지한다고 했으므로, 그러한 변화가 진화적 시간 규모에서는 실제로 일어나고 그래서 진화가 환경을 추적한다는 설명이 이어진다.\n② 다음은 (A)이다. 평균 기온이 낮아지는 변화가 수 세기 동안 지속되면, 선택 압력이 동물들에게 더 긴 털을 갖는 방향으로 작용한다는 사례가 나온다.\n③ 마지막은 (C)이다. 이어서 온도 하락 추세가 다시 상승으로 바뀌면 새로운 선택 압력이 생겨 짧은 털 쪽으로 이동한다는 반대 방향의 사례가 제시된다.\n\n따라서 흐름은\n주어진 글 → (B) → (A) → (C)이다.\n\n정답: ② (B) - (A) - (C)\n\n💡 핵심 단서\n\n* Such changes가 주어진 글의 조건 변화들을 가리킴\n* As a consequence가 진화가 환경을 추적한다는 결론을 이끎\n* If there is와 If after가 온도 변화 사례를 단계적으로 설명함\n\n📌 흐름\n\n주어진 글\n→ (B)\n→ (A)\n→ (C)\n\n📝 한 줄 요약\n\n진화는 환경을 따른다"
+    },
+    {
+        "id":  "34",
+        "number":  "34",
+        "lead":  "The high price of land in metropolitan areas has implications for the efficient employment of resources.\nFor example, in New York City, as in many large cities, sidewalk vending carts sell everything from hot dogs to ice cream.",
+        "sections":  {
+                         "A":  "Aside from the necessary public permits, however, space on the public sidewalk is free to vendors.\nProfit­maximizing street vendors substitute public sidewalks for costly commercial space.",
+                         "B":  "Why are these carts so popular, with over 3,000 in New York City alone?\nConsider the resources used to supply hot dogs: land, labor, capital, entrepreneurial ability, plus intermediate goods such as hot dogs, buns, and other ingredients.\nWhich of these do you suppose is most expensive in New York City?",
+                         "C":  "Retail space along Madison Avenue rents for an average of $550 a year per square foot.\nBecause operating a hot dog cart requires about 4 square yards, it could cost as much as $20,000 a year to rent that much commercial space."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  3,
+        "explanation":  "이 글은 대도시의 높은 토지 가격 때문에 노점상들이 값비싼 상업 공간 대신 공공 보행로를 활용한다는 내용이다.\n\n① (B)가 먼저 온다. 주어진 글에서 뉴욕시의 보행로 판매 카트를 예로 들었으므로, 왜 카트가 그렇게 인기 있는지 묻고 핫도그 판매에 필요한 자원 중 무엇이 비싼지 생각하게 한다.\n② 다음은 (C)이다. 가장 비싼 자원이 토지임을 보여 주기 위해 Madison Avenue 임대료와 카트 운영 공간의 비용을 구체적으로 제시한다.\n③ 마지막은 (A)이다. however를 통해 비싼 상업 공간과 달리 공공 보행로 공간은 무료라는 점을 제시하고, 그래서 노점상이 보행로를 대체 자원으로 쓴다는 결론에 이른다.\n\n따라서 흐름은\n주어진 글 → (B) → (C) → (A)이다.\n\n정답: ③ (B) - (C) - (A)\n\n💡 핵심 단서\n\n* these carts가 주어진 글의 sidewalk vending carts를 가리킴\n* Which of these에서 묻는 비싼 자원이 바로 Retail space로 설명됨\n* however가 값비싼 상업 공간과 무료 공공 보행로를 대비함\n\n📌 흐름\n\n주어진 글\n→ (B)\n→ (C)\n→ (A)\n\n📝 한 줄 요약\n\n노점상은 공간비를 피한다"
+    },
+    {
+        "id":  "35",
+        "number":  "35",
+        "lead":  "The process we go through when we look at a work of art to determine if we recognize and can make sense of its content is not just a visual one.",
+        "sections":  {
+                         "A":  "② As we look and think, we may be given clues about what the work means by where it is, when it was made, what culture it came from, who created it, or why it was made.\n③ We should strive to understand a work of art as we see it, without being influenced by the background of the work, its creator, or its historical context.",
+                         "B":  "④ Any information we can gather helps us understand the work’s context, that is, for what historical, social, personal, political, or scientific reasons the work of art was made.\n⑤ And then, using all the contextual information we have gathered, we interpret the work of art’s content to discover what it means or symbolizes.",
+                         "C":  "① It is a mental process as well, largely based on the elements within and about the work we can identify and categorize."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  4,
+        "explanation":  "이 글은 예술 작품을 이해하는 과정이 시각적인 것만이 아니라, 작품 안팎의 요소와 맥락 정보를 활용하는 정신적 과정이라는 내용이다.\n\n① (C)가 먼저 온다. 주어진 글에서 예술 작품 이해가 단지 시각적 과정만은 아니라고 했으므로, It is a mental process as well이 바로 이어져 그 과정을 정신적 과정으로 설명한다.\n② 다음은 (A)이다. 작품을 보고 생각할 때 얻게 되는 단서들이 계속 제시되고, 원문에 포함된 배경과 맥락에 대한 반대 방향의 진술도 이어진다.\n③ 마지막은 (B)이다. Any information we can gather가 맥락 정보의 중요성을 다시 정리하고, And then이 모은 정보를 활용해 작품의 의미를 해석하는 마지막 단계로 연결한다.\n\n따라서 흐름은\n주어진 글 → (C) → (A) → (B)이다.\n\n정답: ④ (C) - (A) - (B)\n\n💡 핵심 단서\n\n* It is a mental process as well이 not just a visual one을 직접 받음\n* As we look and think가 작품 해석 단서의 흐름을 이어 감\n* And then이 맥락 정보를 모은 뒤 해석하는 마지막 단계를 표시함\n\n📌 흐름\n\n주어진 글\n→ (C)\n→ (A)\n→ (B)\n\n📝 한 줄 요약\n\n작품 해석은 맥락 활용"
+    },
+    {
+        "id":  "38",
+        "number":  "38",
+        "lead":  "Video gaming is one of the most studied technologies with regard to empathy.\nBecause there have been longstanding concerns about the impact of violent video games on youth, much research has been conducted over the last couple of decades on the topic.",
+        "sections":  {
+                         "A":  "The next step in this problematic process would be having diminished emotional responses to violence, which could also interfere with the ability to recognize and/or to sympathize with others, leading to reduced empathy.\nA significant body of work shows an association between extensive violent video gaming and reduced empathy in people.",
+                         "B":  "Part of a normal, healthy reaction to witnessing violent events is to feel negative emotions, and to experience physiological arousal that is connected to fear or disgust.\nWith repeated exposure to violent events — such as what might happen when a person plays violent video games — this normal reaction might become blunted, a phenomenon known as desensitization.",
+                         "C":  "While measuring and documenting the impact of video game violence, scientists have formulated credible explanations of how video gaming could affect empathy."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  5,
+        "explanation":  "이 글은 폭력적인 비디오 게임에 반복 노출되면 폭력에 대한 정상적 감정 반응이 무뎌지고, 이것이 공감 감소로 이어질 수 있다는 내용이다.\n\n① (C)가 먼저 온다. 주어진 글에서 폭력적 비디오 게임의 영향에 관한 연구가 많이 수행되었다고 했으므로, 과학자들이 비디오 게임이 공감에 영향을 미치는 설명을 제시했다는 문장이 이어진다.\n② 다음은 (B)이다. 그 설명의 첫 단계로 폭력 장면을 볼 때의 정상적 감정 반응과, 반복 노출로 그 반응이 무뎌지는 탈감각 현상이 제시된다.\n③ 마지막은 (A)이다. The next step이 탈감각 이후의 문제적 과정으로 이어지며, 감정 반응 감소가 타인 인식과 공감을 방해해 공감 감소로 연결된다는 결론을 낸다.\n\n따라서 흐름은\n주어진 글 → (C) → (B) → (A)이다.\n\n정답: ⑤ (C) - (B) - (A)\n\n💡 핵심 단서\n\n* scientists have formulated credible explanations가 앞의 research를 받음\n* this normal reaction이 폭력 사건을 목격할 때의 정상 반응을 가리킴\n* The next step이 탈감각 이후 단계로 자연스럽게 이어짐\n\n📌 흐름\n\n주어진 글\n→ (C)\n→ (B)\n→ (A)\n\n📝 한 줄 요약\n\n폭력 게임과 공감 감소"
+    },
+    {
+        "id":  "39",
+        "number":  "39",
+        "lead":  "Realising the benefits of differentiation, some brands broadcast their social purpose before they do much actual good.\nTheir marketers are using social purpose to boost the brand’s reputation, rather than embracing the purpose itself.",
+        "sections":  {
+                         "A":  "Otherwise the mission is just window-dressing, or what we call “purpose-washing” ― similar to green-washing, where purpose-driven activities serve mainly for publicity purposes.\nWe end up with what Anand Giridhardas describes in Winners Take All: “social purpose that just furthers the charade of elites disrupting the old order without giving much back”.",
+                         "B":  "Making a real difference with social problems is hard enough; to succeed, it has to follow from an authentic, company-wide commitment to the purpose.",
+                         "C":  "Purpose-washing brands gain one of the benefits of social purpose, differentiation, but only for a short while.\nThey lose out on positioning for future markets, and they might even make employees feel worse about working for them."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  2,
+        "explanation":  "이 글은 기업이 사회적 목적을 진정성 없이 홍보 수단으로만 사용할 때 목적 세탁이 되고, 장기적으로 손해를 본다는 내용이다.\n\n① (B)가 먼저 온다. 주어진 글에서 몇몇 브랜드가 실제 선행보다 사회적 목적을 먼저 홍보한다고 했으므로, 사회 문제를 실제로 해결하려면 회사 전체의 진정한 헌신이 필요하다는 기준이 제시된다.\n② 다음은 (A)이다. Otherwise가 그 기준이 없을 때의 결과를 연결하여, 사명이 겉치레나 목적 세탁에 그친다고 설명한다.\n③ 마지막은 (C)이다. Purpose-washing brands가 앞에서 정의된 목적 세탁 브랜드를 받아, 차별화 이익은 잠깐 얻지만 미래 시장 포지셔닝과 직원 감정 면에서 손해를 본다는 결론으로 이어진다.\n\n따라서 흐름은\n주어진 글 → (B) → (A) → (C)이다.\n\n정답: ② (B) - (A) - (C)\n\n💡 핵심 단서\n\n* to succeed가 실제 사회 문제 해결의 조건을 제시함\n* Otherwise가 진정한 헌신이 없을 때 목적 세탁으로 이어짐을 표시함\n* Purpose-washing brands가 앞의 개념을 받아 결과를 설명함\n\n📌 흐름\n\n주어진 글\n→ (B)\n→ (A)\n→ (C)\n\n📝 한 줄 요약\n\n진정성 없는 목적 세탁"
+    },
+    {
+        "id":  "40",
+        "number":  "40",
+        "lead":  "The brain needs to create a model of a constant pulse ― a schema ― so that we know when the musicians are not conforming to it.\nThis is similar to variations of a melody: We need to have a mental representation of what the melody is in order to know ― and appreciate ― when the musician is taking liberties with it.",
+        "sections":  {
+                         "A":  "Music is organized sound, but the organization has to involve some element of the unexpected or it is emotionally flat and robotic.\nToo much organization may technically still be music, but it would be music that no one wants to listen to.",
+                         "B":  "Metrical extraction, knowing what the pulse is and when we expect it to occur, is a crucial part of musical emotion.\nMusic communicates to us emotionally through systematic violations of expectations.",
+                         "C":  "These violations can occur in any domain ― the domain of pitch, rhythm, tempo, and so on ― but occur they must."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  3,
+        "explanation":  "이 글은 음악이 감정적으로 작동하려면 박자나 멜로디 같은 예상 가능한 패턴이 있어야 하고, 그 기대가 체계적으로 어긋나는 요소도 필요하다는 내용이다.\n\n① (B)가 먼저 온다. 주어진 글에서 일정한 박자 모델과 멜로디 표상을 설명했으므로, 박자를 알고 기대하는 능력이 음악적 감정의 중요한 부분이라는 설명이 이어진다.\n② 다음은 (C)이다. Music communicates... through systematic violations of expectations 뒤에 These violations가 와서 기대 위반이 음높이, 리듬, 속도 등 여러 영역에서 일어날 수 있음을 설명한다.\n③ 마지막은 (A)이다. 기대 위반이 반드시 필요하다는 말 뒤, 음악은 조직화된 소리이지만 예상 밖 요소가 없으면 감정적으로 밋밋하고 기계적이라는 결론이 자연스럽다.\n\n따라서 흐름은\n주어진 글 → (B) → (C) → (A)이다.\n\n정답: ③ (B) - (C) - (A)\n\n💡 핵심 단서\n\n* Metrical extraction이 주어진 글의 constant pulse와 연결됨\n* These violations가 바로 앞의 violations of expectations를 받음\n* but occur they must가 예상 밖 요소의 필요성을 마지막 설명으로 넘김\n\n📌 흐름\n\n주어진 글\n→ (B)\n→ (C)\n→ (A)\n\n📝 한 줄 요약\n\n음악은 기대와 위반"
+    },
+    {
+        "id":  "41~42",
+        "number":  "41~42",
+        "lead":  "The major consumer of oil is transport.\nBut consider what has happened over the last 30 years or so to the technology involved in producing the internal combustion engine.",
+        "sections":  {
+                         "A":  "The cars that Asia buys tomorrow will certainly not be anything like those Americans use today.\nAmericans will not buy today’s cars tomorrow either.\nIn fact, if the price of oil does rise much further then fuel cell technology (which produces energy from water!) will (b) receive yet another momentum.\nThe big car multinationals have already produced the prototype motors ― they are currently racing to try and get prices down and engine performances up.\nTheir future profits depend upon it.",
+                         "B":  "Imagine now if there is a breakthrough in fuel cell technology.\nWhat would happen to oil prices?\nThey would fall dramatically ― signalling much less demand than supply ― and oil companies and OPEC oil producers would stand to (c) lose much income.\nThe fact that this threat is real is driving the producers to look for (d) alternative sources of income.\nThe ‘oil majors’ have diversified and are now more energy companies than oil companies these days and the OPEC countries are urgently attempting to (e) exclude(→develop) other industries.",
+                         "C":  "Because oil is expensive, car engines today are far more (a) efficient in their consumption of fuel (and far less polluting) than they were in 1972."
+                     },
+        "choices":  [
+                        "① (A) - (C) - (B)",
+                        "② (B) - (A) - (C)",
+                        "③ (B) - (C) - (A)",
+                        "④ (C) - (A) - (B)",
+                        "⑤ (C) - (B) - (A)"
+                    ],
+        "answer":  4,
+        "explanation":  "이 글은 석유 가격 상승이 자동차 엔진의 효율화와 연료전지 기술 발전을 촉진하고, 그 결과 석유 회사와 산유국들이 대체 수입원을 찾게 된다는 내용이다.\n\n① (C)가 먼저 온다. 주어진 글에서 운송이 석유의 주요 소비자이고 내연기관 기술 변화를 생각해 보라고 했으므로, 석유가 비싸서 오늘날 엔진이 과거보다 훨씬 효율적이 되었다는 설명이 이어진다.\n② 다음은 (A)이다. 엔진 효율 변화에 이어 미래의 자동차가 지금과 달라질 것이며, 석유 가격이 더 오르면 연료전지 기술이 추진력을 얻고 자동차 회사들이 성능 향상과 가격 인하 경쟁을 한다는 흐름으로 확장된다.\n③ 마지막은 (B)이다. Imagine now if there is a breakthrough가 연료전지 기술 발전의 결과를 가정하고, 석유 가격 하락과 산유 기업의 수입 감소, 대체 수입원 모색으로 결론을 이끈다.\n\n따라서 흐름은\n주어진 글 → (C) → (A) → (B)이다.\n\n정답: ④ (C) - (A) - (B)\n\n💡 핵심 단서\n\n* Because oil is expensive가 내연기관 기술 변화의 이유를 제시함\n* In fact가 석유 가격 상승과 연료전지 기술 발전을 연결함\n* What would happen to oil prices?가 기술 돌파 이후 석유 시장 영향을 묻고 답함\n\n📌 흐름\n\n주어진 글\n→ (C)\n→ (A)\n→ (B)\n\n📝 한 줄 요약\n\n연료기술이 석유를 흔든다"
+    }
+]

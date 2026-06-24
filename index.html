@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sequence Battle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell" id="app">
+    <header class="topbar">
+      <div>
+        <p class="kicker">2026년 6월 고2 모의고사</p>
+        <h1>Sequence Battle</h1>
+      </div>
+      <div class="status-pill" id="modeLabel">Loading</div>
+    </header>
+
+    <main>
+      <section class="boss-panel" aria-label="Boss battle status">
+        <div class="battle-meta">
+          <div>
+            <span class="meta-label">TIME</span>
+            <strong id="timer">120</strong>
+          </div>
+          <div>
+            <span class="meta-label">SCORE</span>
+            <strong id="score">0</strong>
+          </div>
+          <div>
+            <span class="meta-label">Q</span>
+            <strong id="progress">0 / 19</strong>
+          </div>
+        </div>
+
+        <div class="boss-stage" id="screenShake">
+          <div class="damage-pop" id="damagePop" aria-live="polite"></div>
+          <div class="boss" id="boss" aria-hidden="true">
+            <div class="boss-horns"></div>
+            <div class="boss-face">
+              <span class="eye"></span>
+              <span class="eye"></span>
+              <span class="mouth"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hp-wrap" aria-label="Boss HP">
+          <div class="hp-row">
+            <span>BOSS HP</span>
+            <strong id="hpText">100%</strong>
+          </div>
+          <div class="hp-track">
+            <div class="hp-fill" id="hpFill"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen active" id="loadingScreen">
+        <div class="message-box">
+          <h2>데이터를 불러오는 중</h2>
+          <p>문제 데이터를 준비하고 있습니다.</p>
+        </div>
+      </section>
+
+      <section class="screen" id="errorScreen">
+        <div class="message-box error">
+          <h2>로딩 실패</h2>
+          <p id="errorMessage">sequence_questions.json을 불러오지 못했습니다.</p>
+          <button class="primary-button" id="retryButton" type="button">다시 시도</button>
+        </div>
+      </section>
+
+      <section class="screen" id="quizScreen">
+        <div class="question-head">
+          <div>
+            <p class="kicker">순서추론</p>
+            <h2 id="questionNumber">18번</h2>
+          </div>
+          <span class="round-badge" id="roundBadge">1 / 19</span>
+        </div>
+
+        <article class="passage-card">
+          <h3>주어진 글</h3>
+          <p id="leadText"></p>
+        </article>
+
+        <div class="sections-grid" id="sectionsGrid"></div>
+
+        <div class="choices" id="choices"></div>
+
+        <div class="feedback-panel" id="feedbackPanel" aria-live="polite">
+          <div class="feedback-title" id="feedbackTitle"></div>
+          <div class="feedback-answer" id="feedbackAnswer"></div>
+          <div class="explanation" id="explanationText"></div>
+          <button class="primary-button" id="nextButton" type="button">다음 문제</button>
+        </div>
+      </section>
+
+      <section class="screen" id="resultScreen">
+        <div class="result-card">
+          <p class="kicker" id="resultMode">Battle Result</p>
+          <h2 id="resultTitle">결과</h2>
+          <div class="result-stats">
+            <div>
+              <span>정답</span>
+              <strong id="correctCount">0</strong>
+            </div>
+            <div>
+              <span>오답</span>
+              <strong id="wrongCount">0</strong>
+            </div>
+            <div>
+              <span>점수</span>
+              <strong id="finalScore">0</strong>
+            </div>
+          </div>
+          <p id="resultSummary"></p>
+          <div class="result-actions">
+            <button class="primary-button" id="restartButton" type="button">다시 시작</button>
+            <button class="secondary-button" id="reviewButton" type="button">오답 복습</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
